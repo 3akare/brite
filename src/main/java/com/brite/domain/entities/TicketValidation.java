@@ -1,4 +1,4 @@
-package com.brite.domain.entity;
+package com.brite.domain.entities;
 
 import com.brite.domain.enums.TicketValidatioStatusEnum;
 import com.brite.domain.enums.TicketValidationMethodEnum;

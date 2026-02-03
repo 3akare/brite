@@ -1,4 +1,4 @@
-package com.brite.domain.entity;
+package com.brite.domain.entities;
 
 import com.brite.domain.enums.EventStatusEnum;
 import jakarta.persistence.*;
@@ -18,7 +18,6 @@ import java.util.UUID;
 @Setter
 @NoArgsConstructor
 @AllArgsConstructor
-@Builder
 public class Event {
     @Id
     @GeneratedValue(strategy = GenerationType.UUID)
@@ -28,13 +27,13 @@ public class Event {
     @Column(name = "name", nullable = false)
     private String name;
 
-    @Column(name = "start")
+    @Column(name = "event_start")
     private LocalDateTime start;
 
-    @Column(name = "end")
+    @Column(name = "event_end")
     private  LocalDateTime end;
 
-    @Column(name = "value", nullable = false)
+    @Column(name = "venue", nullable = false)
     private String venue;
 
     @Column(name = "sales_start")
